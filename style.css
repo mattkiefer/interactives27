@@ -1,0 +1,30 @@
+    h1 {
+        font-family: 'Times New Roman', Times, serif;
+    }
+    body {
+        margin: auto;
+        width: 50%;
+        background-color: azure;
+    }
+    .photos {
+        display: flex; 
+        justify-content: space-evenly;
+        padding: 10px;
+    }
+    .photo {
+        height: 250px;
+    }
+    .identification {
+        text-align: center;
+    }
+
+/* responsive design */
+@media (orientation:portrait) {
+    body {
+        width: 95%;
+    }
+    p {
+        font-size: 1.3em;
+    }
+
+}
